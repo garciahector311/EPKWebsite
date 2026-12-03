@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJ Hexx | Las Vegas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="stylesheet.css">
+    
+</head>
+<body>
+    <nav>
+    <span style="color: white; font-family: 'Anton SC'; letter-spacing: 3px; margin-right: auto;">HEXX</span>
+
+    <a href="#about">About</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#contact">Contact</a>
+</nav>
+<!-- HERO -->
+    <div class="hero-image">
+        <div class="hero-text">
+            <h1>HEXX</h1>
+            <p>Professional DJ</p>
+            <a href="#contact" class="btn btn-outline-light mt-3">Book Now</a>
+        </div>
+    </div>
+
+    <!-- <div class="photo-banner"></div> -->
+
+<!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+             <div class="row align-items-center">
+                <div class="col-md-5">
+                    <!-- <img src="hexx-stage.JPG" alt="DJ Hexx performing" class="img-fluid rounded mb-3"> -->
+                     <h2>About Hexx</h2>
+                    <p>Hexx is a powerhouse in the Las Vegas nightlife scene, bringing a seamless blend of Latin-American heritage and open-format mastery to the decks. With a career spanning over a decade, Hexx has become a staple of the Fremont Street Experience, currently holding a high-energy residency at Mickie Finnz. Known for his technical precision and an intuitive ability to read a room, his sets are a genre-bending journey through Hip-Hop, EDM, and Latin hits to timeless party classics. Whether he’s commanding a massive outdoor stage or an intimate club floor, Hexx delivers a high-octane atmosphere that keeps the dance floor packed until the lights come up.</p>
+                </div>
+                <div class="col-md-7">
+                    <h2>Notable Venues</h2>
+        
+        <table class="table table-bordered table-dark mt-3">
+            <thead>
+                <tr>
+                    <td>Strip & Casinos</td>
+                    <td>Downtown & Fremont</td>
+                    <td>Lounges and Nightlife</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Resorts World</td>
+                    <td>Mickie Finnz (Residency)</td>
+                    <td>Luv Lounge</td>
+                </tr>
+                <tr>
+                    <td>Stadium Swim (Circa)</td>
+                    <td>Fremont Street Experience (Residency)</td>
+                    <td>Passion Hookah Lounge</td>
+                </tr>
+                  <tr>
+                    <td>Planet Hollywood (Koi)</td>
+                    <td>Oddfellows</td>
+                    <td>Hard Rock Cafe</td>
+                </tr>
+                  <tr>
+                    <td>Tropicana Casino</td>
+                    <td>Commonwealth</td>
+                    <td>La Jolla
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        </div>
+        </div>
+        </div>
+    </section>
+<!-- SCHEDULE -->
+
+
+<section id="schedule">
+  <div class="container">
+    <h2>Upcoming Dates</h2>
+    <div id="content"></div>
+  </div>
+</section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+     <div class="container">
+        <div class="row">
+            <div class="col-md-5">
+    <h2>Book DJ HEXX</h2>
+     <p>Available for nightclubs, weddings, corporate events and private parties.</p>
+     <p>📍 Las Vegas, NV</p>
+    </div>
+    <div class="col-md-7">
+    <form id="bookingForm">
+  <div class="mb-3">
+    <label for="name" class="form-label">Name</label>
+    <input type="text" class="form-control" id="name" name="name">
+    <div class="text-danger" id="nameError"></div>
+  </div>
+  <div class="mb-3">
+     <label for="email" class="form-label">Email</label>
+    <input type="email" class="form-control" id="email" name="email">
+    <div class="text-danger" id="emailError"></div>
+  </div>
+  <div class="mb-3">
+     <label for="venue" class="form-label">Venue</label>
+    <input type="text" class="form-control" id="venue" name="venue">
+    <div class="text-danger" id="venueError"></div>
+  </div>
+  <div class="mb-3">
+    <label for="eventdate">Event Date</label>
+    <input type="date" id="eventdate" class="form-control" name="eventdate">
+    <div class="text-danger" id="eventDateError"></div>
+  </div>
+  <div class="mb-3">
+     <label for="message" class="form-label">Message</label>
+    <textarea class="form-control" id="message" rows="3" name="message"></textarea>
+    <div class="text-danger" id="messageError"></div>
+  </div>
+  <button id="submit" type="submit" class="btn btn-primary">Submit</button>
+</form>
+    </div>
+    </div>
+    </div>
+    </section>
+
+    <footer>
+         <p>© 2026 DJ Hexx. All rights reserved.</p>
+    </footer>
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+     <script src="script.js"></script>
+
+</body>
+</html>
