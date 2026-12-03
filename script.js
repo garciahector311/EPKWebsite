@@ -72,16 +72,12 @@ document.querySelector('#bookingForm').addEventListener('submit', function(e) {
 
 
    async function listUpcomingEvents() {
-    let allEvents = [];
-    const calendarIds = ['1cda77328ffb959dd8adde1c911d0399a5201a1142ab5596e27d32d8ed8d5fa1@group.calendar.google.com', 
-        '177325c6f4ad64d16fa36ede23b90cc8ae124d7808e9ec2481777342e72a8377@group.calendar.google.com'];
-    
-    for (let i = 0; i < calendarIds.length; i++) {
-        const url = `https://www.googleapis.com/calendar/v3/calendars/${calendarIds[i]}/events?key=${API_KEY}&maxResults=10&singleEvents=true&orderBy=startTime&timeMin=${new Date().toISOString()}`;
-        const response = await fetch(url);
-        const data = await response.json();
-        allEvents = allEvents.concat(data.items);
-    }
+    const response = await fetch('/.netlify/functions/events');
+        if (!response.ok) {
+            document.getElementById('content').innerText = 'Schedule unavailable right now.';
+            return;
+        }
+        const allEvents = await response.json();
     
     // your sort and display code goes here
 
